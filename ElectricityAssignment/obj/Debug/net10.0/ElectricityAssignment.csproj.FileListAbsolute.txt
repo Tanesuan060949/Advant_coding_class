@@ -1,0 +1,16 @@
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\bin\Debug\net10.0\ElectricityAssignment.exe
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\bin\Debug\net10.0\ElectricityAssignment.deps.json
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\bin\Debug\net10.0\ElectricityAssignment.runtimeconfig.json
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\bin\Debug\net10.0\ElectricityAssignment.runtimeconfig.dev.json
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\bin\Debug\net10.0\ElectricityAssignment.dll
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\bin\Debug\net10.0\ElectricityAssignment.pdb
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\obj\Debug\net10.0\ElectricityAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\obj\Debug\net10.0\ElectricityAssignment.AssemblyInfoInputs.cache
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\obj\Debug\net10.0\ElectricityAssignment.AssemblyInfo.cs
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\obj\Debug\net10.0\ElectricityAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\obj\Debug\net10.0\ElectricityAssignment.dll
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\obj\Debug\net10.0\refint\ElectricityAssignment.dll
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\obj\Debug\net10.0\ElectricityAssignment.pdb
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\obj\Debug\net10.0\ElectricityAssignment.genruntimeconfig.cache
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\obj\Debug\net10.0\ref\ElectricityAssignment.dll
+C:\Users\Asus tuf\Desktop\CS_2_2569\Assignment02\ElectricityAssignment\obj\Debug\net10.0\Electric.FF5DCB82.Up2Date
